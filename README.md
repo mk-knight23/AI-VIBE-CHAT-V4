@@ -139,7 +139,6 @@ npm run dev          # Next.js with Turbopack
 npm run build        # Production build
 npm run start        # Production server
 npm run lint         # ESLint
-npm run test         # Jest tests
 ```
 
 ---
